@@ -1,0 +1,3 @@
+[submodule "androidvisual"]
+	path = androidvisual
+	url = https://github.com/DianaKonfederatova/androidvisual.git
